@@ -46,7 +46,7 @@ boxes.forEach((box) => {
 });
 
 const gameDraw = () => {
-    msg.innerTExt = `Game was a Draw`;
+    msg.innerText = `Game was a Draw`;
     msgContainer.classList.remove("hide");
     disableBoxes();
 };
